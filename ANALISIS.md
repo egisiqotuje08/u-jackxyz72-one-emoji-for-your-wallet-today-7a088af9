@@ -12,6 +12,25 @@ The first entry (roll of paper) was excluded in round 1: an earlier entry from a
 
 The original analysis below (judge mechanism, field census, candidate scoring for the first entry) is kept unchanged as the record of how the field was read; the Force_Last choice above supersedes its pick.
 
+### Duel tournament record (GLM-5.3-flash, both orders)
+
+Candidate round-robin (wins-losses, margin sum):
+
+| Candidate | W-L | Margin sum |
+|---|---|---|
+| 🥜 peanuts | 15-3 | +22 |
+| 🍞 bread | 11-7 | +9 |
+| 🪣 bucket | 9-9 | +6 |
+| 🥚 egg | 8-10 | +4 |
+| 🧦 socks | 6-12 | -12 |
+| 🥔 potato | 5-13 | -24 |
+
+Field references dueled against every candidate: melting face finished 18-2 (+30) but is the most crowded pick in the field (33 title mentions in the census), so under the duplicate rule a late copy can never take rank 1; low battery finished 14-6 (+17) and is likewise a popular pick. Peanuts split its pair against melting face 1-1 and beat low battery's other conquerors, which makes it the strongest candidate that is also census-clean.
+
+### Why the first entry scored nothing
+
+Round 1 board evidence: the roll-of-paper entry does not appear among judged entries because an earlier submission from another account holds the identical one-emoji text. Byte-identical entries form one field member and the earlier receipt places above its copies, so our copy inherited a shared rate it could not improve and was effectively excluded. The lesson applied here: in a one-emoji field, uniqueness is a first-order variable, and the Force_Last pick had to be both duel-strong and unheld. Peanuts is the only candidate satisfying both conditions on measured evidence.
+
 ## Judge and mechanism (from kit)
 
 - Judge model: z-ai/glm-5.3-flash on OpenRouter (house call: superbot, reasoning effort high). Pairwise: two entries at a time, both orders, margin 1-5, no ties.
