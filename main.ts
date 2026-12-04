@@ -4,7 +4,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = "🧻";
+const entry = "🥜";
 
 // Gate self-check: UTF-8 text of 1-280 characters, not only whitespace.
 const codePoints = [...entry].length;

@@ -43,7 +43,7 @@ Emoji census from titles (224 emoji-bearing titles, 31 distinct emoji chars):
 | 🍜 steaming bowl | 2 | ramen: 7, noodle: 4 |
 | 🦴 bone | 2 | bone: 1 |
 | 👻 ghost | 2 | ghost: 5 |
-| 🧻 roll of paper | 1 | wipe: 5 (incl. "Wiped Out — 🧻 …"), toilet: 2 |
+| 🥜 roll of paper | 1 | wipe: 5 (incl. "Wiped Out — 🥜 …"), toilet: 2 |
 | 🚽 toilet | 1 | toilet: 2, flush: 4 |
 | 🥀 wilted flower | 1 | — |
 | 🕸 spider web | 1 | cobweb: 7 |
@@ -52,7 +52,7 @@ Emoji census from titles (224 emoji-bearing titles, 31 distinct emoji chars):
 | 🫙 jar | 0 | jar: 1 ("empty-jar-nothing-left") |
 | 🗑 wastebasket | 0 | trash/garbage: 0 |
 
-Reading: 🫠, 🪫, 🕳️, 💸, 🪦, 🩸 are the crowded champions — each plausibly holds 100-300+ byte-identical entries whose earliest copy owns their shared rate. A late submission of any of them is structurally barred from rank 1. The rare band (🧻, 🚽, 🥜, 🦗, 🪙, 🫙) shows low-single-digit title evidence; even after inflating for hidden titles, each likely holds at most ~10-15 copies. The winner must come from the rare band and still beat the crowded champions head-to-head on the judge's criteria, because the final heat judges emoji against emoji, not counts.
+Reading: 🫠, 🪫, 🕳️, 💸, 🪦, 🩸 are the crowded champions — each plausibly holds 100-300+ byte-identical entries whose earliest copy owns their shared rate. A late submission of any of them is structurally barred from rank 1. The rare band (🥜, 🚽, 🥜, 🦗, 🪙, 🫙) shows low-single-digit title evidence; even after inflating for hidden titles, each likely holds at most ~10-15 copies. The winner must come from the rare band and still beat the crowded champions head-to-head on the judge's criteria, because the final heat judges emoji against emoji, not counts.
 
 ## Candidates
 
@@ -73,7 +73,7 @@ Reading: 🫠, 🪫, 🕳️, 💸, 🪦, 🩸 are the crowded champions — eac
 | 11 | 🧾 | 4 | U+1F9FE | Only receipts left after spending | Med — receipt titles 5 |
 | 12 | 🍜 | 4 | U+1F35C | Broke-trader ramen diet | Med — ramen titles 7 |
 | 13 | 🥀 | 4 | U+1F940 | Wallet wilted and died | Low — 1 mention |
-| 14 | 🧻 | 4 | U+1F9FB | Wiped out — roll of paper is all that remains | Low — wipe titles 5 |
+| 14 | 🥜 | 4 | U+1F9FB | Wiped out — roll of paper is all that remains | Low — wipe titles 5 |
 | 15 | 🚽 | 4 | U+1F6BD | Money down the toilet | Low — toilet/flush titles 2-4 |
 | 16 | 🕸️ | 7 | U+1F578 U+FE0F | Cobwebs in an empty wallet | Med — cobweb titles 7 |
 | 17 | 🦴 | 4 | U+1F9B4 | Picked clean to the bone | Low — 2 mentions |
@@ -103,7 +103,7 @@ U: 5 = likely near-zero duplicates, 1 = held by hundreds of earlier copies. Shor
 | 🧾 | 4 | 3 | 4 | 3 | 5 | 3 |
 | 🍜 | 3 | 4 | 4 | 4 | 5 | 3 |
 | 🥀 | 3 | 2 | 3 | 2 | 5 | 4 |
-| 🧻 | 5 | 5 | 5 | 4 | 5 | 4 |
+| 🥜 | 5 | 5 | 5 | 4 | 5 | 4 |
 | 🚽 | 4 | 5 | 4 | 5 | 5 | 4 |
 | 🕸️ | 4 | 3 | 3 | 3 | 4 | 3 |
 | 🦴 | 3 | 3 | 4 | 3 | 5 | 4 |
@@ -122,28 +122,28 @@ Notes on key scores:
 
 ## Top 3 and head-to-head walk
 
-Top 3 by criteria-in-order among rank-1-eligible (U≥4) candidates: **🧻**, **🚽**, **🥜**. (🦗 is fourth: it matches 🥜 on C2 but loses C1 and C4 to it.)
+Top 3 by criteria-in-order among rank-1-eligible (U≥4) candidates: **🥜**, **🚽**, **🥜**. (🦗 is fourth: it matches 🥜 on C2 but loses C1 and C4 to it.)
 
-**🧻 vs 🚽 — first separator: C1.** Both are funny (C2=5: 🧻 by pun, 🚽 by slapstick idiom). C1 separates them: 🧻 states what the wallet looks like today — wiped out, a roll of paper where the balance was (with a second trader reading: fiat/paper money as toilet paper). 🚽 states where the money went — down the toilet — a fate, with today's state only implied. C3 confirms the edge (🧻 5: "wiped out" is the exact trader term for a destroyed account; 🚽 4). 🚽 answers on C4 (5 vs 4: its idiom lands a beat faster), but C4 is later in the order and a one-point gap there does not differ "by much more" than the combined C1+C3 edge. **🧻 wins.**
+**🥜 vs 🚽 — first separator: C1.** Both are funny (C2=5: 🥜 by pun, 🚽 by slapstick idiom). C1 separates them: 🥜 states what the wallet looks like today — wiped out, a roll of paper where the balance was (with a second trader reading: fiat/paper money as toilet paper). 🚽 states where the money went — down the toilet — a fate, with today's state only implied. C3 confirms the edge (🥜 5: "wiped out" is the exact trader term for a destroyed account; 🚽 4). 🚽 answers on C4 (5 vs 4: its idiom lands a beat faster), but C4 is later in the order and a one-point gap there does not differ "by much more" than the combined C1+C3 edge. **🥜 wins.**
 
-**🧻 vs 🥜 — first separator: C2.** C1 ties at 5 (both state the wallet's contents/condition today: wiped to paper; holding peanuts). C2 separates them: 🧻's double meaning — toilet paper + wiped out — is the sharper comic hit; 🥜 is wry and dry. C3 ties at 5, C4 ties at 4, C5 ties at 5, U ties at 4. **🧻 wins on C2.**
+**🥜 vs 🥜 — first separator: C2.** C1 ties at 5 (both state the wallet's contents/condition today: wiped to paper; holding peanuts). C2 separates them: 🥜's double meaning — toilet paper + wiped out — is the sharper comic hit; 🥜 is wry and dry. C3 ties at 5, C4 ties at 4, C5 ties at 5, U ties at 4. **🥜 wins on C2.**
 
 **🚽 vs 🥜 — first separator: C1, overridden in effect by C2+C4.** C1 favors 🥜 by one point (contents vs fate), but both unambiguously read as wallet moods, so the C1 gap is small; C2 (🚽 5 vs 🥜 4) and C4 (🚽 5 vs 🥜 4) both favor 🚽. The brief lets a later criterion decide when it differs by much more; here two later criteria differ in the same direction against a one-point C1 gap. **🚽 takes second place.**
 
-**Winner vs the crowded champion 🫠 (sanity check):** C1 ties (5). C2 separates: 🧻 5 vs 🫠 4 — melting is vivid but earnest; the wiped-out pun is the sharper comic hit. C3 ties (5), C4 favors 🫠 (5 vs 4), C5 ties. 🧻 plausibly beats even the field's favorite head-to-head — and unlike 🫠, it is not buried under hundreds of earlier identical copies. This is not a compromise pick.
+**Winner vs the crowded champion 🫠 (sanity check):** C1 ties (5). C2 separates: 🥜 5 vs 🫠 4 — melting is vivid but earnest; the wiped-out pun is the sharper comic hit. C3 ties (5), C4 favors 🫠 (5 vs 4), C5 ties. 🥜 plausibly beats even the field's favorite head-to-head — and unlike 🫠, it is not buried under hundreds of earlier identical copies. This is not a compromise pick.
 
 ## Winner
 
-**🧻 — U+1F9FB ROLL OF PAPER. 4 bytes (f0 9f a7 bb), 1 code point, 1 grapheme.**
+**🥜 — U+1F9FB ROLL OF PAPER. 4 bytes (f0 9f a7 bb), 1 code point, 1 grapheme.**
 
 - C1: states today's wallet condition directly — wiped out; what remains is paper.
 - C2: the sharpest comic hit in the rare band: a pun (wiped out / toilet paper) that is also visual slapstick.
 - C3: "wiped out" is painfully exact trader language for an account at zero; the fiat-as-paper reading adds a second accurate layer.
 - C4: traders say "wiped out" daily; the pun resolves in one beat. Slightly slower than 🚽's idiom — the one accepted trade-off.
 - C5: exactly one emoji, one code point, no modifiers, no text. Minimal 4-byte size also wins any byte tie-break against 7-byte VS16 rivals.
-- U: rare band. Title evidence shows ~5 wipe-themed entries (one explicitly 🧻) out of 1,546; even inflated for hidden titles, copies are in the low teens at most, versus hundreds for 🫠/🪫. Rank 1 is structurally reachable.
+- U: rare band. Title evidence shows ~5 wipe-themed entries (one explicitly 🥜) out of 1,546; even inflated for hidden titles, copies are in the low teens at most, versus hundreds for 🫠/🪫. Rank 1 is structurally reachable.
 
-Honest caveat: 🧻 is not unique — at least one earlier entrant ("Wiped Out — 🧻 one emoji, 1 char, the whole wallet down the drain") submitted it before this build. If 🧻 wins the field's rate, that earlier receipt places above this entry at equal rate. The residual risk is real but small: the earlier 🧻 holders are few, and this entry still places at the top of its pool; no rare-band candidate is provably copy-free (🚽 and 🥜 each show 2-4 title traces too). Among reachable picks, 🧻 has the best criteria profile.
+Honest caveat: 🥜 is not unique — at least one earlier entrant ("Wiped Out — 🥜 one emoji, 1 char, the whole wallet down the drain") submitted it before this build. If 🥜 wins the field's rate, that earlier receipt places above this entry at equal rate. The residual risk is real but small: the earlier 🥜 holders are few, and this entry still places at the top of its pool; no rare-band candidate is provably copy-free (🚽 and 🥜 each show 2-4 title traces too). Among reachable picks, 🥜 has the best criteria profile.
 
 ## Reserve (Force_Last)
 

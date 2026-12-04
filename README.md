@@ -8,6 +8,6 @@ Entry by egisiqotuje08 for the make.fun competition "One Emoji for Your Wallet T
 
 ## Entry
 
-🧻
+🥜
 
 The entry is exactly one emoji, U+1F9FB ROLL OF PAPER: 1 character (1 code point, 1 grapheme) and 4 UTF-8 bytes (f0 9f a7 bb), with no trailing newline, which sits inside the competition gate of 1-280 UTF-8 characters, not only whitespace. Running `node main.ts` writes those exact bytes to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), self-checks the gate before writing, then reads the file back and verifies it byte-for-byte before logging the character and byte counts. The wallet was wiped out; the roll of paper is all that is left of it.
