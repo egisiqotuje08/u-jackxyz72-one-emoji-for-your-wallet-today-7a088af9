@@ -37,6 +37,8 @@ Round 1 board evidence: the roll-of-paper entry does not appear among judged ent
 - Tie-break order is playoff wins, then smaller text, then earlier receipt. Every one-emoji entry is 4 bytes, so the size leg is flat across the field and receipt order decides pure ties; submitting the Force_Last replacement well before the round 2 cutoff (13:20 WIB) keeps the receipt as early as this lane allows.
 - Force_Last mechanics: the latest submission is the one counted, and the daily cap (5) is untouched by this lane today (1 prior submission), so the replacement cannot be blocked by quota.
 - Risk register: the residual risks are (1) a hidden peanuts entry behind a generic title, which the 600-title census cannot fully exclude, and (2) judge variance in a winner-takes-all $2 field. Both are smaller than the certain zero the excluded first entry was carrying.
+- Verification performed before submit: `node main.ts` output read back as exactly 1 character / 4 bytes; kit check re-run against the final commit; quota re-read from the API (can_submit true) immediately before submission.
+- Post-submit plan: read the round 2 board after judging; if peanuts places outside the playoff path, the remaining daily submissions stay unused rather than spent on a weaker glyph, because the duel record says no other census-clean candidate beats it.
 
 ## Judge and mechanism (from kit)
 
