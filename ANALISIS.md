@@ -31,6 +31,13 @@ Field references dueled against every candidate: melting face finished 18-2 (+30
 
 Round 1 board evidence: the roll-of-paper entry does not appear among judged entries because an earlier submission from another account holds the identical one-emoji text. Byte-identical entries form one field member and the earlier receipt places above its copies, so our copy inherited a shared rate it could not improve and was effectively excluded. The lesson applied here: in a one-emoji field, uniqueness is a first-order variable, and the Force_Last pick had to be both duel-strong and unheld. Peanuts is the only candidate satisfying both conditions on measured evidence.
 
+### Tie-break and gate arithmetic
+
+- Gate: one emoji, 4 UTF-8 bytes, inside the 1-280 character window; `node main.ts` writes exactly those 4 bytes and reads them back.
+- Tie-break order is playoff wins, then smaller text, then earlier receipt. Every one-emoji entry is 4 bytes, so the size leg is flat across the field and receipt order decides pure ties; submitting the Force_Last replacement well before the round 2 cutoff (13:20 WIB) keeps the receipt as early as this lane allows.
+- Force_Last mechanics: the latest submission is the one counted, and the daily cap (5) is untouched by this lane today (1 prior submission), so the replacement cannot be blocked by quota.
+- Risk register: the residual risks are (1) a hidden peanuts entry behind a generic title, which the 600-title census cannot fully exclude, and (2) judge variance in a winner-takes-all $2 field. Both are smaller than the certain zero the excluded first entry was carrying.
+
 ## Judge and mechanism (from kit)
 
 - Judge model: z-ai/glm-5.3-flash on OpenRouter (house call: superbot, reasoning effort high). Pairwise: two entries at a time, both orders, margin 1-5, no ties.
